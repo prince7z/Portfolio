@@ -84,11 +84,12 @@ const Header = () => {
       priority
       style={{
         maskImage:
-          "linear-gradient(to bottom, black 0%, black 62%, rgba(0, 0, 0, 0.65) 78%, transparent 100%)",
+          "linear-gradient(to bottom, black 0%, black 86%, rgba(0, 0, 0, 0.7) 94%, transparent 100%)",
         WebkitMaskImage:
-          "linear-gradient(to bottom, black 0%, black 62%, rgba(0, 0, 0, 0.65) 78%, transparent 100%)",
+          "linear-gradient(to bottom, black 0%, black 86%, rgba(0, 0, 0, 0.7) 94%, transparent 100%)",
       }}
       className="
+        z-10
       -translate-y-4
         object-contain
         grayscale-[20%]
