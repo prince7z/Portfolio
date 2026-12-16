@@ -82,6 +82,12 @@ const Header = () => {
       src={profileImage}
       fill
       priority
+      style={{
+        maskImage:
+          "linear-gradient(to bottom, black 0%, black 62%, rgba(0, 0, 0, 0.65) 78%, transparent 100%)",
+        WebkitMaskImage:
+          "linear-gradient(to bottom, black 0%, black 62%, rgba(0, 0, 0, 0.65) 78%, transparent 100%)",
+      }}
       className="
       -translate-y-4
         object-contain
@@ -95,8 +101,6 @@ const Header = () => {
         group-hover:-translate-y-11
       "
     />
-    {/* Subtle fade overlay at bottom */}
-    <div className="absolute bottom-0 left-0 right-0 h-1/3 bg-gradient-to-t from-white via-white/20 to-transparent dark:from-black dark:via-black/40 pointer-events-none translate-y-7 transition-all duration-700 group-hover:translate-y-4.5" />
   </div>
   <ScrollDownArrow />
 </section>
